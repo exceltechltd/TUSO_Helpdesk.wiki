@@ -1,1 +1,1 @@
-**TUSO Helpdesk Server Hosting Guide**
+**TUSO Help Desk Server Hosting Guide**
