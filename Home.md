@@ -1,1 +1,1 @@
-Welcome to the TUSO_Helpdesk wiki!
+TUSO Helpdesk Server Hosting Guide.
