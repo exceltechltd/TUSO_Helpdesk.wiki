@@ -18,9 +18,9 @@ Make sure to follow every step one by one otherwise you will get an error. So be
 
 # Troubleshooting
 
-* [Development Mode Error](https://github.com/excelbd/SC-IIS-Production-Deploy/wiki/Development-Mode)
-* [Site Not Found Error](https://github.com/excelbd/SC-IIS-Production-Deploy/wiki/Site-Not-Found)
-* [Web Config Error/Edit Issue](https://github.com/excelbd/SC-IIS-Production-Deploy/wiki/Configure-Error)
+* [Development Mode Error](https://github.com/exceltechltd/TUSO_Helpdesk/wiki/Development-Mode)
+* [Site Not Found Error](https://github.com/exceltechltd/TUSO_Helpdesk/wiki/Site-Not-Found-Error)
+* [Web Configure Error](https://github.com/exceltechltd/TUSO_Helpdesk/wiki/Configure-Error)
 
 # Site Name Update
 
