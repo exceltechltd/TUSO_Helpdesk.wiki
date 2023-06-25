@@ -46,8 +46,3 @@ Assuming the default configuration and TLS is configured for your web applicatio
 ![Screenshot from 2022-07-31 13-15-10](https://user-images.githubusercontent.com/92359442/182014835-1e53cb17-e13c-4774-8372-98904a3fd19a.png)
 
 * **Then Continue with `next` and wait until all of necessary tools & features are installed successfully.**
-
-
-# Handle Error 
-
-If you get any kind of error in regards to IIS Server Configuration you can simply study on [this](https://enterprise.arcgis.com/en/web-adaptor/latest/install/iis/enable-iis-10-components-server.htm) article & try to figure it out. 
