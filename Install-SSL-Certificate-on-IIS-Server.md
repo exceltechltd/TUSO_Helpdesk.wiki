@@ -5,6 +5,7 @@ If you don't know about `SSL` you can simply study on it over [here](https://www
 **Let's get Started**
 
 * Open `Certify the web` Application which we have already Installed on our server. 
+
 * Click `New Certificate` ->  `Select Site` -> `Request Certificate` that will be create new SSL Certificate for your `domain` with `90 Days` Validation. 
 
 ![tuso000](https://github.com/exceltechltd/TUSO_Helpdesk/assets/110321226/4469ac74-b527-4f9e-80b4-9fadce361742)
@@ -13,7 +14,7 @@ If you don't know about `SSL` you can simply study on it over [here](https://www
 
 * Now Test your SSL Certificate `Select Your Application & Click Test`
 
-
+![tuso222](https://github.com/exceltechltd/TUSO_Helpdesk/assets/110321226/f7923970-e7ce-4558-ba69-0096fc22e4ea)
 
 * If your Application's `domain` status is `Success` then you can move forward 
 
