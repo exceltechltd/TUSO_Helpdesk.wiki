@@ -1,6 +1,6 @@
 # Configure Database Connection
 
-* Open your `SSMS`.
+* Open your `SQL Server Management Studio [SSMS]`.
 
 * Browse `Security` -> `Login` -> `sa` then Right Click on `sa` and go to the `Properties`. 
 
@@ -18,7 +18,7 @@
 
 * Once restart is completed, enable `Security Login`. 
 
-* To Enable the `Security Login` right click over the connection` and go to-> `Properties` -> `Security` then select `Successful logins only` Press `OK`.
+* To Enable the `Security Login` right click over the connection and go to `Properties` -> `Security` then select `Successful logins only` > then Press `OK`.
 
 ![image](https://user-images.githubusercontent.com/92359442/182020559-098cde52-bafd-47fa-9070-f2657f1b4a33.png)
 
@@ -39,7 +39,7 @@
 
 ![image](https://user-images.githubusercontent.com/92359442/182020811-dcb89ed9-125e-4c16-aa0b-082b67ec4c98.png)
 
-* Click `Device` -> `Add` -> `Select Path -> C:\DB\TUSO` and select your `TUSO.bak` file. Make sure to your database should be `.bak` extension. 
+* Click `Device` -> `Add` -> `Select Path -> C:\DB\TUSO` and select your `TUSO.bak` file. Make sure your database file is with `.bak` extension. 
 
 ![image](https://user-images.githubusercontent.com/106147860/221406474-101a0af4-cc3d-414d-9090-d477e43c5ca8.png)
 
@@ -47,10 +47,6 @@
 
 ![image](https://user-images.githubusercontent.com/106147860/221406546-a196d486-4d0d-4cac-af77-adc66960da8b.png)
 
-* If you have more Database, simply follow this documentation to restore all of the database.
+* If you have more than one Database, simply follow the above steps to restore all of your databases.
 
 **Our Database Configuration Part is Completed** 
-
-# Handel Error
-
-If you get any kind of error that related on `SSMS` Configuration you can simply study on [this](https://www.dundas.com/support/learning/documentation/installation/how-to-enable-sql-server-authentication) article & try to figure it out.
