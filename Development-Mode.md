@@ -10,7 +10,7 @@ Swapping to Development environment will display more detailed information about
 
 `The Development environment shouldn't be enabled for deployed applications.` It can result in displaying sensitive information from exceptions to end users. For local debugging, enable the `Development` environment by setting the `ASPNETCORE_ENVIRONMENT` environment variable to Development and restarting the app.
 
-# To Solve This Issue 
+## To Solve This Issue 
 
 * Check your Database Connection String
 * Update your Database with your Credentials
