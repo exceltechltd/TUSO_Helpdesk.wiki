@@ -1,6 +1,5 @@
-# Install SSL Certificate on IIS Server
-
-If you don't know about `SSL` you can simply study on it over [here](https://www.namecheap.com/support/knowledgebase/article.aspx/786/33/what-is-an-ssl-certificate-and-what-is-it-used-for/?gclid=Cj0KCQjw0JiXBhCFARIsAOSAKqCHNw2K_syXK16UL5_Kkw72gfgVPuYEGXZXr9DRScNbId8e3BSYjkgaAowgEALw_wcB) I thing now you have some idea about `SSL` Now we are good to go. 
+If you are not aware on what is `SSL` you can study it over [Here]
+(https://www.namecheap.com/support/knowledgebase/article.aspx/786/33/what-is-an-ssl-certificate-and-what-is-it-used-for/?gclid=Cj0KCQjw0JiXBhCFARIsAOSAKqCHNw2K_syXK16UL5_Kkw72gfgVPuYEGXZXr9DRScNbId8e3BSYjkgaAowgEALw_wcB). This will help to get an overview of what SSL is and why need this.
 
 **Let's get Started**
 
