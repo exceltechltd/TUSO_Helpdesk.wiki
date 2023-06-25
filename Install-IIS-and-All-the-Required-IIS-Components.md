@@ -1,4 +1,4 @@
-# Install IIS and All of Required IIS Components
+# Install IIS and All the Required IIS Components
 
 We are going to deploy our application on IIS Server. Do you know what is IIS??  or IIS Server? Don't worry! the following informations will help you to know all the necessary things that you have to know to deploy the Applications properly.  
 
