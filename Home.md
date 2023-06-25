@@ -7,7 +7,7 @@ This repo we will describes how to configure an Internet Information Services (I
 Make sure to follow every step one by one otherwise you will get an error. So be careful to apply all of the instructions which is provided in this document. if you follow the process, you will be able to successfully deploy Dot NET Application to IIS Server.
 
 * [Add A record](https://github.com/exceltechltd/TUSO_Helpdesk/wiki/Add-A-record)
-* [Download Required Tools](https://github.com/exceltechltd/TUSO_Helpdesk/wiki/Download-Tools)
+* [Download Required Tools](https://github.com/exceltechltd/TUSO_Helpdesk/wiki/Download-Required-Tools)
 * [Install IIS and All the Required IIS Components](https://github.com/exceltechltd/TUSO_Helpdesk/wiki/Install-IIS-and-All-the-Required-IIS-Components)
 * [Configure Host Name](https://github.com/exceltechltd/TUSO_Helpdesk/wiki/Configure-Host-Name)
 * [Configure Database Connection](https://github.com/exceltechltd/TUSO_Helpdesk/wiki/Configure-Database-Connection)
