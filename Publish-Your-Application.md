@@ -1,6 +1,6 @@
 # Publish Your Application
 
-There are `Six` type of publications available on `Visual Studio`. We will go with `Folder` base publications then we will update published folder on our Server. 
+There are `Six` type of publications available on `Visual Studio`. We will go with `Folder based` publication then we will update published folder on our Server. 
 
 **To Published the Application Open your `Project` with `Visual Studio.` And follow all of step carefully `Note :` { If you missed anything you will be unable to deploy the application or you will got an Error!}** 
 
@@ -18,7 +18,7 @@ There are `Six` type of publications available on `Visual Studio`. We will go wi
 
 * Select the `Publish` button.
 
-# Follow This Screen Shots One By One 
+# Follow the steps as mentioned
 
 * Step One
 
@@ -40,7 +40,3 @@ There are `Six` type of publications available on `Visual Studio`. We will go wi
 
 <img width="606" alt="tuso888" src="https://github.com/exceltechltd/TUSO_Helpdesk/assets/110321226/defa7ab1-304b-4161-a148-b00ca5654dae">
 
-
-# Handel Error
-
-If you got any kind of error that related to Application `Publish` you can simply study on [this](https://docs.microsoft.com/en-us/aspnet/core/tutorials/publish-to-iis?view=aspnetcore-6.0&tabs=visual-studio) article & try to figure it out.
