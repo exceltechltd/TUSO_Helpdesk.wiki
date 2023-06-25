@@ -1,4 +1,4 @@
-# Configure Database
+# Configure Database Connection
 
 * Open your `SSMS`.
 
