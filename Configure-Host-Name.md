@@ -1,5 +1,3 @@
-# Configure Host Name
-
 You must ensure that your computer host name is configured correctly before you run the Deployment Engine. 
 
 # What We Are Going To Do
