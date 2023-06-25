@@ -7,11 +7,14 @@ If you don't know about `SSL` you can simply study on it over [here](https://www
 * Open `Certify the web` Application which we have already Installed on our server. 
 * Click `New Certificate` ->  `Select Site` -> `Request Certificate` that will be create new SSL Certificate for your `domain` with `90 Days` Validation. 
 
-![image](https://user-images.githubusercontent.com/106147860/221407836-464bcc41-64f7-43a0-9d93-dab5c59f466a.png)
+![tuso000](https://github.com/exceltechltd/TUSO_Helpdesk/assets/110321226/4469ac74-b527-4f9e-80b4-9fadce361742)
+
+![Tuso111](https://github.com/exceltechltd/TUSO_Helpdesk/assets/110321226/320794f1-2bad-4b93-bad3-5cbae804c220)
 
 * Now Test your SSL Certificate `Select Your Application & Click Test`
 
-![image](https://user-images.githubusercontent.com/106147860/221407804-f134248f-c59a-4500-88e5-8973211a1660.png)
+
+
 * If your Application's `domain` status is `Success` then you can move forward 
 
 * Now Just Simply Add `SSL` Certificate for your `WEB` & `API` Applications.
