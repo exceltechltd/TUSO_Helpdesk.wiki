@@ -1,7 +1,5 @@
-# Site Not Found Error
+If you get any kind of error related to `Site Not Found` or `404` Error! 
 
-If your got any kind of error that related to `Site Not Found` or `404` Error! 
+* Then you may have missed any step that's related to publishing the application.
 
-* Then you missed any kind of step that related to publish application.
-
-* Remove your all kind of previous data & follow the step form  `Publish Application`. 
+* Remove all previous data & follow the steps again from `Publish Your Application From Visual Studio`. 
