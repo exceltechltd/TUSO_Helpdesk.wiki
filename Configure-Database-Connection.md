@@ -49,4 +49,4 @@
 
 * If you have more than one Database, simply follow the above steps to restore all of your databases.
 
-**Our Database Configuration Part is Completed** 
+**Our Database Configuration and Restoration is now successfully Completed** 
