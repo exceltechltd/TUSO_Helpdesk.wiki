@@ -24,6 +24,6 @@ Make sure to follow every step one by one otherwise you will get an error. So be
 
 # Site Name Update
 
-* Update Your Existing Domain, Follow the instruction from [here](https://github.com/exceltechltd/TUSO_Helpdesk/wiki/Add-A-record)
+* Update Your Existing Domain, Follow the instruction from [here](https://github.com/exceltechltd/TUSO_Helpdesk/wiki/Configure-Host-Name)
 * Install SSL Certificate for New Domain, Follow the instruction from [here](https://github.com/exceltechltd/TUSO_Helpdesk/wiki/Install-SSL-Certificate-on-IIS-Server)
 * Remove HTTP Binding & Run the Application, Follow the instruction from [here](https://github.com/exceltechltd/TUSO_Helpdesk/wiki/Browse-Your-Application)
